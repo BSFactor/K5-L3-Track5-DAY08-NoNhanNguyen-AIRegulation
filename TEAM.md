@@ -41,5 +41,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @phamtuan2xx3-alt
 
-- Việc đã làm: Hoàn thành Chu trình 2 (`ngay-08/so-sanh.csv`, S1–S3 đạt `kiem_so_sanh.py` không lỗi/cảnh báo), xác định `vai_caseco` cho `U01–U10` và điền trọn gói lô B (`U03` Chatbot hỗ trợ khách, `U04` FaceCheck, `U10` Quảng cáo “tài xế ảo”) trong `ngay-08/ma-tran.csv`, đồng thời hoàn thiện ghi chép `ngay-08/lab-8.md`.
-- Điều học được: Phân biệt rõ vai `NHA_CUNG_CAP` và `BEN_TRIEN_KHAI` giúp tránh gắn nhầm nghĩa vụ (ví dụ với `U04` FaceCheck và `U10` Quảng cáo “tài xế ảo”); nhận ra xác minh sinh trắc 1:1 (`U04`) khác với nhận dạng sinh trắc từ xa trong Phụ lục III điểm 1(a), và thấy rõ khác biệt phạm vi giữa EU AI Act với Luật 134/2025 + QĐ 33/2026 trên các ca tuyển dụng và nơi làm việc.
+- Việc đã làm: Hoàn thành Chu trình 2 (`ngay-08/so-sanh.csv`), rà vai CaseCo cho `U01-U10` và điền lô B (`U03`, `U04`, `U10`) trong `ngay-08/ma-tran.csv`, ghép ma trận 10 thẻ và hoàn thiện `ngay-08/lab-8.md`.
+- Điều học được: Phân biệt rõ vai `NHA_CUNG_CAP` và `BEN_TRIEN_KHAI` khi mua giải pháp ngoài như FaceCheck (`U04`) hay công cụ tạo video (`U10`), phân biệt xác minh khuôn mặt 1:1 với nhận dạng sinh trắc từ xa, và thấy chỗ khác nhau về phạm vi giữa EU AI Act với Luật 134/2025 + QĐ 33/2026.
