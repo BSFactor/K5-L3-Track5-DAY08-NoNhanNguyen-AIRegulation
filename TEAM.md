@@ -10,11 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | BSFactor | Nguyễn Nam Khánh | 2A202603871 | Chu trình 1 (`bac-eu.csv`); Ma trận `U01, U05` & review cột EU; đồng bộ Ngày 7, merge `main` & chạy kiểm tra `labkit` |
-| 2 | NguyenQuangDao | Nguyễn Quang Đạo | 2A202603614 | Chu trình 2 (`so-sanh.csv`); Ma trận `U07–U09` & review cột VN; ghi chép `ngay-08/lab-8.md` |
-| 3 | nguyenquangtiep | Nguyễn Quang Tiệp | 2A202603946 | Chu trình 3 (`nist.csv`); Capstone `xep-loai-rui-ro.csv` & mục Ngày 8 trong `charter-v0.md` |
-| 4 | nguyentung04 | Nguyễn Văn Tùng | 2A202603471 | Ca biên `tranh-luan.md` (`U02, U06`); Ma trận `U02, U06`; kiểm chứng điều luật (+ tùy chọn `su-co.csv`) |
-| 5 | phamtuan2xx3-alt | Phạm Quang Tuấn | 2A202603824 | Bước 1 vai `U01–U10`; Ma trận `U03, U04, U10`, ghép `ma-tran.csv` & chạy `kiem_ma_tran.py`; tổng hợp `TEAM.md` |
+| 1 | BSFactor | Nguyễn Nam Khánh | 2A202603871 | Chu trình 1 (`bac-eu.csv`); Ca biên `tranh-luan.md` (`U02, U06`); Ma trận `U01, U02, U05, U06` & review cột EU; soát điều luật, merge `main` & chạy `labkit` (+ tùy chọn `su-co.csv`) |
+| 2 | phamtuan2xx3-alt | Phạm Quang Tuấn | 2A202603824 | Chu trình 2 (`so-sanh.csv`); Bước 1 vai `U01–U10`; Ma trận `U03, U04, U10`, ghép `ma-tran.csv` & chạy `kiem_ma_tran.py`; ghi chép `lab-8.md` & tổng hợp `TEAM.md` |
+| 3 | nguyenquangtiep | Nguyễn Quang Tiệp | 2A202603946 | Chu trình 3 (`nist.csv`); Ma trận `U07–U09` & review cột VN; Capstone `xep-loai-rui-ro.csv` & mục Ngày 8 trong `charter-v0.md` |
 
 ## Vai trong ba chu trình và Lab 8
 
@@ -22,10 +20,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · EU AI Act | BSFactor | nguyentung04 | phamtuan2xx3-alt |
-| Chu trình 2 · Luật AI Việt Nam | NguyenQuangDao | BSFactor | nguyenquangtiep |
-| Chu trình 3 · NIST AI RMF | nguyenquangtiep | NguyenQuangDao | nguyentung04 |
-| Lab 8 | phamtuan2xx3-alt | BSFactor, NguyenQuangDao | nguyentung04, nguyenquangtiep |
+| Chu trình 1 · EU AI Act | BSFactor | phamtuan2xx3-alt | nguyenquangtiep |
+| Chu trình 2 · Luật AI Việt Nam | phamtuan2xx3-alt | nguyenquangtiep | BSFactor |
+| Chu trình 3 · NIST AI RMF | nguyenquangtiep | BSFactor | phamtuan2xx3-alt |
+| Lab 8 | phamtuan2xx3-alt | BSFactor | nguyenquangtiep |
 
 ## INDIVIDUAL
 
