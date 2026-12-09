@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 08
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** NoNhanNguyen
+- **Lớp** L3 Track 5
 - **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
 
 ## Thành viên
@@ -10,8 +10,11 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | BSFactor | Nguyễn Nam Khánh | 2A202603871 | Chu trình 1 (`bac-eu.csv`); Ma trận `U01, U05` & review cột EU; đồng bộ Ngày 7, merge `main` & chạy kiểm tra `labkit` |
+| 2 | NguyenQuangDao | Nguyễn Quang Đạo | 2A202603614 | Chu trình 2 (`so-sanh.csv`); Ma trận `U07–U09` & review cột VN; ghi chép `ngay-08/lab-8.md` |
+| 3 | nguyenquangtiep | Nguyễn Quang Tiệp | 2A202603946 | Chu trình 3 (`nist.csv`); Capstone `xep-loai-rui-ro.csv` & mục Ngày 8 trong `charter-v0.md` |
+| 4 | nguyentung04 | Nguyễn Văn Tùng | 2A202603471 | Ca biên `tranh-luan.md` (`U02, U06`); Ma trận `U02, U06`; kiểm chứng điều luật (+ tùy chọn `su-co.csv`) |
+| 5 | phamtuan2xx3-alt | Phạm Quang Tuấn | 2A202603824 | Bước 1 vai `U01–U10`; Ma trận `U03, U04, U10`, ghép `ma-tran.csv` & chạy `kiem_ma_tran.py`; tổng hợp `TEAM.md` |
 
 ## Vai trong ba chu trình và Lab 8
 
@@ -19,10 +22,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · EU AI Act | | | |
-| Chu trình 2 · Luật AI Việt Nam | | | |
-| Chu trình 3 · NIST AI RMF | | | |
-| Lab 8 | | | |
+| Chu trình 1 · EU AI Act | BSFactor | nguyentung04 | phamtuan2xx3-alt |
+| Chu trình 2 · Luật AI Việt Nam | NguyenQuangDao | BSFactor | nguyenquangtiep |
+| Chu trình 3 · NIST AI RMF | nguyenquangtiep | NguyenQuangDao | nguyentung04 |
+| Lab 8 | phamtuan2xx3-alt | BSFactor, NguyenQuangDao | nguyentung04, nguyenquangtiep |
 
 ## INDIVIDUAL
 
