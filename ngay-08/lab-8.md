@@ -1,11 +1,16 @@
 # Lab 8: ghi chép của nhóm
 
-**Nhóm:** …   **Thành viên có mặt:** …
+**Nhóm:** NoNhanNguyen   **Thành viên có mặt:** Nguyễn Nam Khánh (@BSFactor), Phạm Quang Tuấn (@phamtuan2xx3-alt), Nguyễn Quang Tiệp (@nguyenquangtiep)
 
 ## Ba câu hỏi
-1. Hệ thống nào hai luật xếp khác nhau nhiều nhất? Vì sao hai luật khác nhau ở chỗ đó? …
-2. CaseCo đóng vai gì với FaceCheck và Robotaxi, và điều đó đổi nghĩa vụ của CaseCo thế nào? …
-3. Nếu chỉ được làm một nghĩa vụ trước 2/12/2027 cho DriverFast, nhóm chọn nghĩa vụ nào, vì sao? …
+1. Hệ thống nào hai luật xếp khác nhau nhiều nhất? Vì sao hai luật khác nhau ở chỗ đó?
+   Hai hệ thống hai luật xếp chênh nhau rõ nhất trong ma trận của CaseCo là **`U05` MoodCam** (EU: `CAM`, VN: `THAP`) và **`U01` DriverFast** (EU: `CAO`, VN: `THAP`). Lý do là hai luật chọn phạm vi điều chỉnh khác nhau: EU AI Act (Điều 5 và Phụ lục III điểm 4) bảo vệ trực diện quyền người lao động tại nơi làm việc nên cấm suy luận cảm xúc ở nơi làm việc (trừ y tế/an toàn) và xếp tuyển dụng vào nhóm rủi ro cao; trong khi Luật Trí tuệ nhân tạo 134/2025/QH15 và danh mục QĐ 33/2026 giới hạn mức `CAO` theo danh mục đóng 6 lĩnh vực hiện hành (chưa đưa tuyển dụng và quản lý người lao động vào danh mục, đồng thời Điều 7 không cấm riêng suy luận cảm xúc nơi làm việc, dù vẫn chịu Điều 30 Luật 91/2025 và khoản 8 Điều 3 BLLĐ 2019).
+2. CaseCo đóng vai gì với FaceCheck và Robotaxi, và điều đó đổi nghĩa vụ của CaseCo thế nào?
+   CaseCo đóng vai **bên triển khai (`BEN_TRIEN_KHAI`)** với cả **`U04` FaceCheck** (mua phần mềm đối chiếu khuôn mặt 1:1 từ FaceCheck Pte. Ltd.) và **`U09` Robotaxi** (mua phần mềm xe tự lái từ hãng nước ngoài để vận hành thí điểm tại Hà Nội). Nhờ không phải `NHA_CUNG_CAP`, CaseCo không gánh các nghĩa vụ thiết kế, quản trị dữ liệu huấn luyện, lập hồ sơ kỹ thuật gốc, tự phân loại hay đánh giá sự phù hợp trước khi đưa ra thị trường (`VN-PL`, `VN-CA`, `VN-HS`, `EU-RM/DG/TD/CA/AR`), mà tập trung vào sử dụng đúng hướng dẫn, giám sát con người (`VN-HO`), quản lý/báo cáo sự cố (`VN-SC`) và giải trình (`VN-GT`). Với `U09` Robotaxi (mức `CAO` tại VN theo QĐ 33/2026 lĩnh vực Giao thông vận tải), Luật 134/2025 quy định nếu hệ thống vận hành đúng quy định mà vẫn gây thiệt hại thì bên triển khai phải **bồi thường trước** rồi yêu cầu nhà cung cấp hoàn trả theo thỏa thuận; còn với `U04` FaceCheck (xác minh 1:1 thuộc `TOI_THIEU` ở EU và `THAP` ở VN, không phải nhận dạng từ xa), trọng tâm nghĩa vụ chuyển sang bảo vệ dữ liệu sinh trắc đặc biệt theo GDPR và Điều 30 Luật 91/2025.
+3. Nếu chỉ được làm một nghĩa vụ trước 2/12/2027 cho DriverFast, nhóm chọn nghĩa vụ nào, vì sao?
+   Nhóm chọn **`EU-DG` (Quản trị dữ liệu huấn luyện, kiểm định và kiểm thử — Điều 10 EU AI Act)**. Vì `U01` DriverFast dùng để sàng lọc và đánh giá hồ sơ ứng viên, rủi ro lớn nhất là thiên lệch dữ liệu lịch sử; nếu dữ liệu không phù hợp, thiếu tính đại diện hoặc còn thiên lệch thì phải thu thập lại và huấn luyện lại mô hình từ gốc (mất thời gian lâu nhất, không thể xử lý gấp vào phút chót trước 2/12/2027). Làm tốt `EU-DG` trước cũng là nền tảng để hoàn thiện hồ sơ kỹ thuật (`EU-TD`), đánh giá sự phù hợp (`EU-CA`) tại EU và đáp ứng yêu cầu chống phân biệt đối xử theo khoản 8 Điều 3 BLLĐ 2019 tại Việt Nam.
 
 ## Câu hỏi nhóm mang sang Ngày 9
-- Ai trong CaseCo nên được quyền phê duyệt đưa một hệ thống rủi ro cao vào sử dụng? …
+- Ai trong CaseCo (chức danh nghiệp vụ phụ trách sản phẩm, bộ phận Pháp chế, hay Hội đồng phê duyệt rủi ro AI) nên được quyền phê duyệt đưa một hệ thống rủi ro cao như `U01` DriverFast hoặc `U08` PayLater vào sử dụng, và cần quy trình đánh giá tác động cùng cơ chế dừng khẩn cấp như thế nào để có người chịu trách nhiệm cuối cùng khi phát hiện thiên lệch hoặc sự cố?
+
+> Nguồn kiểm chứng điều luật: `du-lieu/eu-ai-act-tom-tat.md`, `du-lieu/luat-ai-vn-tom-tat.md`, `du-lieu/nghia-vu.csv`.

@@ -34,7 +34,12 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm: Hoàn thành Chu trình 1 EU AI Act (`ngay-08/bac-eu.csv`, E1–E6 đạt `kiem_bac_eu.py` không lỗi/cảnh báo), phân tích trọn gói 2 thẻ EU trọng điểm `U01` (DriverFast) và `U05` (MoodCam) trong `ngay-08/ma-tran.csv`, kiểm tra môi trường bằng `check_setup.py` và lập kế hoạch phân công song song (`PHAN_CONG.md`).
 - Điều học được: Luật AI áp dụng theo nơi đầu ra hệ thống được sử dụng (dù CaseCo đặt tại Việt Nam, bán DriverFast sang Berlin vẫn là nhà cung cấp ngoài EU phải chỉ định đại diện ủy quyền `EU-AR` theo Điều 22); cùng một hệ thống như MoodCam hay DriverFast có thể bị xếp khác biệt hoàn toàn giữa EU AI Act (`CAM`/`CAO`) và Luật 134/2025 + QĐ 33/2026 (`THAP`).
 
-### @ten-github
+### @phamtuan2xx3-alt
+
+- Việc đã làm: Hoàn thành Chu trình 2 (`ngay-08/so-sanh.csv`, S1–S3 đạt `kiem_so_sanh.py` không lỗi/cảnh báo), xác định `vai_caseco` cho `U01–U10` và điền trọn gói lô B (`U03` Chatbot hỗ trợ khách, `U04` FaceCheck, `U10` Quảng cáo “tài xế ảo”) trong `ngay-08/ma-tran.csv`, đồng thời hoàn thiện ghi chép `ngay-08/lab-8.md`.
+- Điều học được: Phân biệt rõ vai `NHA_CUNG_CAP` và `BEN_TRIEN_KHAI` giúp tránh gắn nhầm nghĩa vụ (ví dụ với `U04` FaceCheck và `U10` Quảng cáo “tài xế ảo”); nhận ra xác minh sinh trắc 1:1 (`U04`) khác với nhận dạng sinh trắc từ xa trong Phụ lục III điểm 1(a), và thấy rõ khác biệt phạm vi giữa EU AI Act với Luật 134/2025 + QĐ 33/2026 trên các ca tuyển dụng và nơi làm việc.
+
+### @nguyenquangtiep
 
 - Việc đã làm:
 - Điều học được:
