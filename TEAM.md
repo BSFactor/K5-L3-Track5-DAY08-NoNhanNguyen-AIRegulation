@@ -31,6 +31,11 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
+### @BSFactor
+
+- Việc đã làm: Hoàn thành Chu trình 1 EU AI Act (`ngay-08/bac-eu.csv`, E1–E6 đạt `kiem_bac_eu.py` không lỗi/cảnh báo), phân tích trọn gói 2 thẻ EU trọng điểm `U01` (DriverFast) và `U05` (MoodCam) trong `ngay-08/ma-tran.csv`, kiểm tra môi trường bằng `check_setup.py` và lập kế hoạch phân công song song (`PHAN_CONG.md`).
+- Điều học được: Luật AI áp dụng theo nơi đầu ra hệ thống được sử dụng (dù CaseCo đặt tại Việt Nam, bán DriverFast sang Berlin vẫn là nhà cung cấp ngoài EU phải chỉ định đại diện ủy quyền `EU-AR` theo Điều 22); cùng một hệ thống như MoodCam hay DriverFast có thể bị xếp khác biệt hoàn toàn giữa EU AI Act (`CAM`/`CAO`) và Luật 134/2025 + QĐ 33/2026 (`THAP`).
+
 ### @ten-github
 
 - Việc đã làm:
